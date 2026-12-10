@@ -26,6 +26,11 @@ class ToolSettings(BaseSettings):
     BING_SUBSCRIPTION_KEY: str = "xxxx"
     WEB_SEARCH_NUM_RESULTS: int = 5
 
+    # Floo sandbox code interpreter (https://getfloo.com); the floo-sandbox
+    # SDK reads the key as FLOO_API_KEY, so FLOO_KEY is passed through to it.
+    FLOO_KEY: str = ""
+    CODE_INTERPRETER_TIMEOUT: int = 120
+
     R2R_BASE_URL: str = "http://127.0.0.1:8000"
     R2R_USERNAME: str = None
     R2R_PASSWORD: str = None

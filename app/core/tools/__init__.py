@@ -11,16 +11,19 @@ from app.core.tools.external_function_tool import ExternalFunctionTool
 from app.core.tools.openapi_function_tool import OpenapiFunctionTool
 from app.core.tools.file_search_tool import FileSearchTool
 from app.core.tools.web_search import WebSearchTool
+from app.core.tools.code_interpreter import CodeInterpreterTool
 
 
 class AvailableTools(str, Enum):
     FILE_SEARCH = "file_search"
     WEB_SEARCH = "web_search"
+    CODE_INTERPRETER = "code_interpreter"
 
 
 TOOLS = {
     AvailableTools.FILE_SEARCH: FileSearchTool,
     AvailableTools.WEB_SEARCH: WebSearchTool,
+    AvailableTools.CODE_INTERPRETER: CodeInterpreterTool,
 }
 
 
